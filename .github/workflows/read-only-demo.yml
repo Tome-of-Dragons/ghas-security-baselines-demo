@@ -1,0 +1,17 @@
+name: Read-only security demo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm the demo workflow ran
+        run: echo "Synthetic GHAS baseline demo"
